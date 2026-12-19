@@ -19,6 +19,7 @@ const PUBLIC_LINKS = [
   { href: '/demand', label: 'Demand' },
   { href: '/rates', label: 'Rates' },
   { href: '/impact', label: 'Impact' },
+  { href: '/about', label: 'About' },
 ];
 
 export default function Navbar() {
@@ -30,7 +31,7 @@ export default function Navbar() {
       <nav aria-label="Main" className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center justify-between gap-4">
           <Link href="/" className="text-lg font-semibold text-field-700">
-            AgriLink
+            AgriLink 🌾
           </Link>
           <Link href="/assistant" className="rounded-full bg-soil-100 px-3 py-1 text-xs font-medium text-soil-600 sm:hidden">
             AI intake
