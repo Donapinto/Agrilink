@@ -1,0 +1,99 @@
+{
+  "users": [
+    { "id": "u_farmer_1", "name": "Ramesh Jadhav", "phone": "9000000001", "role": "farmer", "village": "Narayangaon", "taluka": "Junnar" },
+    { "id": "u_farmer_2", "name": "Sunita Pawar", "phone": "9000000002", "role": "farmer", "village": "Manchar", "taluka": "Ambegaon" },
+    { "id": "u_farmer_3", "name": "Anil Gaikwad", "phone": "9000000003", "role": "farmer", "village": "Ghodegaon", "taluka": "Ambegaon" },
+    { "id": "u_provider_1", "name": "Shree Custom Hiring Centre, Junnar", "phone": "9000000004", "role": "provider", "village": "Junnar", "taluka": "Junnar" },
+    { "id": "u_provider_2", "name": "Vitthal Shinde (tractor & harvester owner)", "phone": "9000000005", "role": "provider", "village": "Ale", "taluka": "Junnar" },
+    { "id": "u_provider_3", "name": "Pune Drone Works (drone pilot)", "phone": "9000000006", "role": "provider", "village": "Manchar", "taluka": "Ambegaon" },
+    { "id": "u_coord_1", "name": "Meena Dhumal (FPC coordinator, Ambegaon)", "phone": "9000000007", "role": "coordinator", "village": "Manchar", "taluka": "Ambegaon" }
+  ],
+  "equipment": [
+    {
+      "id": "eq_1", "ownerId": "u_provider_1", "name": "Mahindra 575 tractor with rotavator",
+      "services": ["land_prep", "sowing", "post_harvest"], "capacity": "45 HP",
+      "rateUnit": "acre", "rateAmount": 1800, "baseVillage": "Junnar",
+      "villagesServed": ["Junnar", "Narayangaon", "Ale"], "unavailableDates": ["2027-01-12"],
+      "createdAt": "2026-11-01T09:00:00.000Z"
+    },
+    {
+      "id": "eq_2", "ownerId": "u_provider_1", "name": "Tractor-mounted boom sprayer",
+      "services": ["spraying_sprayer"], "capacity": "400 L tank",
+      "rateUnit": "acre", "rateAmount": 350, "baseVillage": "Junnar",
+      "villagesServed": ["Junnar", "Narayangaon", "Ale", "Manchar"], "unavailableDates": [],
+      "createdAt": "2026-11-01T09:10:00.000Z"
+    },
+    {
+      "id": "eq_3", "ownerId": "u_provider_2", "name": "Combine harvester",
+      "services": ["harvesting"], "capacity": "4.5 m header",
+      "rateUnit": "acre", "rateAmount": 2400, "baseVillage": "Ale",
+      "villagesServed": ["Ale", "Narayangaon", "Junnar"], "unavailableDates": ["2027-01-20", "2027-01-21"],
+      "createdAt": "2026-11-03T08:30:00.000Z"
+    },
+    {
+      "id": "eq_4", "ownerId": "u_provider_2", "name": "50 HP tractor with seed drill",
+      "services": ["sowing", "land_prep"], "capacity": "50 HP",
+      "rateUnit": "acre", "rateAmount": 1500, "baseVillage": "Ale",
+      "villagesServed": ["Ale", "Narayangaon", "Manchar"], "unavailableDates": [],
+      "createdAt": "2026-11-03T08:40:00.000Z"
+    },
+    {
+      "id": "eq_5", "ownerId": "u_provider_3", "name": "10 L agricultural spray drone",
+      "services": ["spraying_drone"], "capacity": "10 L payload",
+      "rateUnit": "acre", "rateAmount": 900, "baseVillage": "Manchar",
+      "villagesServed": ["Manchar", "Ghodegaon", "Ale"], "unavailableDates": ["2027-01-13"],
+      "createdAt": "2026-11-05T11:00:00.000Z"
+    },
+    {
+      "id": "eq_6", "ownerId": "u_provider_2", "name": "Tractor with trolley",
+      "services": ["post_harvest"], "capacity": "3 tonne trolley",
+      "rateUnit": "day", "rateAmount": 800, "baseVillage": "Ale",
+      "villagesServed": ["Ale", "Junnar", "Narayangaon"], "unavailableDates": [],
+      "createdAt": "2026-11-03T08:50:00.000Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": "req_1", "farmerId": "u_farmer_1", "serviceType": "land_prep", "crop": "sugarcane",
+      "areaAcres": 1.2, "village": "Narayangaon", "startDate": "2027-01-10", "endDate": "2027-01-11",
+      "status": "open", "notes": "", "createdAt": "2026-12-15T10:00:00.000Z"
+    },
+    {
+      "id": "req_2", "farmerId": "u_farmer_1", "serviceType": "spraying_drone", "crop": "grapes",
+      "areaAcres": 1.2, "village": "Narayangaon", "startDate": "2027-01-14", "endDate": "2027-01-14",
+      "status": "open", "notes": "Downy mildew outbreak, urgent", "createdAt": "2026-12-16T07:30:00.000Z"
+    },
+    {
+      "id": "req_3", "farmerId": "u_farmer_2", "serviceType": "sowing", "crop": "wheat",
+      "areaAcres": 2.5, "village": "Manchar", "startDate": "2027-01-15", "endDate": "2027-01-16",
+      "status": "open", "notes": "", "createdAt": "2026-12-16T12:00:00.000Z"
+    },
+    {
+      "id": "req_4", "farmerId": "u_farmer_3", "serviceType": "spraying_sprayer", "crop": "onion",
+      "areaAcres": 3, "village": "Ghodegaon", "startDate": "2027-01-13", "endDate": "2027-01-13",
+      "status": "open", "notes": "", "createdAt": "2026-12-17T09:15:00.000Z"
+    },
+    {
+      "id": "req_5", "farmerId": "u_farmer_3", "serviceType": "harvesting", "crop": "wheat",
+      "areaAcres": 3, "village": "Ghodegaon", "startDate": "2026-12-02", "endDate": "2026-12-03",
+      "status": "completed", "notes": "", "createdAt": "2026-11-25T08:00:00.000Z"
+    },
+    {
+      "id": "req_6", "farmerId": "u_farmer_2", "serviceType": "land_prep", "crop": "cotton",
+      "areaAcres": 1.5, "village": "Manchar", "startDate": "2027-01-08", "endDate": "2027-01-08",
+      "status": "matched", "notes": "", "createdAt": "2026-12-14T06:45:00.000Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_1", "requestId": "req_5", "equipmentId": "eq_3", "providerId": "u_provider_2",
+      "farmerId": "u_farmer_3", "serviceType": "harvesting", "startDate": "2026-12-02", "endDate": "2026-12-03",
+      "status": "completed", "agreedRate": 2400, "rateUnit": "acre", "createdAt": "2026-11-26T10:00:00.000Z"
+    },
+    {
+      "id": "bk_2", "requestId": "req_6", "equipmentId": "eq_4", "providerId": "u_provider_2",
+      "farmerId": "u_farmer_2", "serviceType": "land_prep", "startDate": "2027-01-08", "endDate": "2027-01-08",
+      "status": "requested", "agreedRate": 1500, "rateUnit": "acre", "createdAt": "2026-12-14T07:00:00.000Z"
+    }
+  ]
+}
