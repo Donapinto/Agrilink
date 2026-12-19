@@ -4,6 +4,8 @@ AgriLink aggregates farmer demand for agricultural machinery and services (tract
 
 Built for the Milestone 2 brief (React / Next.js, Context API, Tailwind CSS, REST API integration, AI integration) and shaped around the farm mechanization case study.
 
+live demo: https://agrilink-psi-beryl.vercel.app/
+
 ## The problem
 
 Small and marginal farmers cannot afford their own machinery. Providers exist, but they are scattered across villages. Farmers spend days phoning operators, face unclear prices, and hit scheduling conflicts during Kharif and Rabi sowing. Providers sit idle in quiet weeks because they cannot see where demand is.
@@ -19,7 +21,7 @@ Small and marginal farmers cannot afford their own machinery. Providers exist, b
 
 ### Key features
 
-- **Demand board:** open requests grouped by village and service, with totals and earliest start date.
+- **Demand board:** open requests grouped by village and service, with totals, earliest start date and a search box.
 - **Matching:** providers are filtered by service, then ranked by village or taluka match, price, and completed jobs. Each result lists the reasons for its rank. Busy or unavailable providers are shown but cannot be booked.
 - **Booking workflow:** requested, confirmed, in progress, completed, with declined and cancelled branches. Each transition is limited to the role allowed to make it.
 - **Rate reference:** posted rates by service, unit and taluka (lowest, average, highest).
@@ -74,6 +76,7 @@ app/
   page.js                  landing page
   layout.js                root layout, wraps the app in AppProvider
   assistant/page.js        AI intake
+  about/page.js            About page
   farmer/request/new/      post a request
   farmer/requests/         my requests, matches and bookings
   provider/equipment/      list and manage equipment
@@ -93,7 +96,7 @@ scripts/seed.js            resets the local database
 2. Import the repo into Vercel and add the environment variables in the Vercel dashboard.
 3. Vercel's project folder is read-only at runtime, so the JSON database cannot be written there. For a demo, set `AGRILINK_DB_PATH=/tmp/db.json`. Data then resets when the function restarts. For real use, replace `lib/db.js` with a hosted database such as Supabase or Postgres.
 
-## Known limits (be honest about these in the report)
+## Known limits
 
 - **Identity is a pilot switcher, not login.** Anyone can pick any user. Add phone OTP or similar before real use.
 - **Storage is a single JSON file.** It suits a local pilot, not concurrent multi-user traffic.
@@ -111,4 +114,12 @@ scripts/seed.js            resets the local database
 
 ## Screenshots
 
-Add screenshots of the landing page, my requests with ranked providers, provider bookings, the demand board, rate reference, impact dashboard and AI intake here.
+![Demand board](screenshots/screenshot-1.png)
+![Rate reference](screenshots/screenshot-2.png)
+![Impact dashboard](screenshots/screenshot-3.png)
+![About page](screenshots/screenshot-4.png)
+![AI intake](screenshots/screenshot-5.png)
+![AI intake result](screenshots/screenshot-6.png)
+![Post a service request](screenshots/screenshot-7.png)
+
+
