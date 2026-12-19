@@ -116,10 +116,10 @@ scripts/seed.js            resets the local database
 
 ![Demand board](screenshots/screenshot-1.png)
 ![Rate reference](screenshots/screenshot-2.png)
-![impact](screenshots/screenshot-3.png)
-![about](screenshots/screenshot-4.png)
+![Impact dashboard](screenshots/screenshot-3.png)
+![About page](screenshots/screenshot-4.png)
 ![AI intake](screenshots/screenshot-5.png)
-![AI intake](screenshots/screenshot-6.png)
-![Post request](screenshots/screenshot-7.png)
+![AI intake result](screenshots/screenshot-6.png)
+![Post a service request](screenshots/screenshot-7.png)
 
 
