@@ -1,5 +1,6 @@
 'use client';
 
+import { useState } from 'react';
 import { Card, EmptyState, ErrorBanner, Loading, PageHeader, Badge } from '@/components/ui';
 import ServiceFilter from '@/components/ServiceFilter';
 import { useApiData, useApp } from '@/context/AppContext';
@@ -8,8 +9,15 @@ import { formatDate } from '@/lib/dates';
 
 export default function DemandPage() {
   const { serviceFilter } = useApp();
+  const [search, setSearch] = useState('');
   const path = `/api/demand${serviceFilter ? `?service=${serviceFilter}` : ''}`;
   const { loading, data, error } = useApiData(path, { needsUser: false });
+
+  const groups = (data?.groups ?? []).filter((g) =>
+    `${g.village} ${g.taluka} ${serviceLabel(g.serviceType)}`
+      .toLowerCase()
+      .includes(search.toLowerCase())
+  );
 
   return (
     <>
@@ -20,12 +28,21 @@ export default function DemandPage() {
       />
       <ErrorBanner message={error} />
       {loading && <Loading />}
-      {data && data.groups.length === 0 && (
+
+      <input
+        type="text"
+        value={search}
+        onChange={(e) => setSearch(e.target.value)}
+        placeholder="Search by village or service..."
+        className="mb-4 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
+      />
+
+      {data && groups.length === 0 && (
         <EmptyState title="No open requests for this filter" />
       )}
 
       <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        {data?.groups.map((g) => (
+        {groups.map((g) => (
           <li key={`${g.village}-${g.serviceType}`}>
             <Card className="h-full">
               <div className="flex items-start justify-between gap-2">
