@@ -111,4 +111,10 @@ scripts/seed.js            resets the local database
 
 ## Screenshots
 
-Add screenshots of the landing page, my requests with ranked providers, provider bookings, the demand board, rate reference, impact dashboard and AI intake here.
+![Landing page](screenshots/screenshot-1.png)
+![Screenshot 2](screenshots/screenshot-2.png)
+![Screenshot 3](screenshots/screenshot-3.png)
+![Screenshot 4](screenshots/screenshot-4.png)
+![Screenshot 5](screenshots/screenshot-5.png)
+![Screenshot 6](screenshots/screenshot-6.png)
+
